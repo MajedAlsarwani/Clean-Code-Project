@@ -1,0 +1,32 @@
+2026-11-30 08:44:28,517 churn_tests INFO - Running test_import
+2026-11-30 08:44:28,521 churn_library INFO - Loaded 10127 rows and 22 columns from ./data/bank_data.csv
+2026-11-30 08:44:28,521 churn_tests INFO - SUCCESS: import_data returned shape (10127, 22)
+2026-11-30 08:44:28,521 churn_tests INFO - Running test_add_churn_column
+2026-11-30 08:44:28,525 churn_library INFO - Loaded 10127 rows and 22 columns from ./data/bank_data.csv
+2026-11-30 08:44:28,526 churn_tests INFO - SUCCESS: add_churn_column flagged 1627 customers
+2026-11-30 08:44:28,526 churn_tests INFO - Running test_eda
+2026-11-30 08:44:28,529 churn_library INFO - Loaded 10127 rows and 22 columns from ./data/bank_data.csv
+2026-11-30 08:44:28,589 churn_library INFO - Saved figure ./images/eda/churn_distribution.png
+2026-11-30 08:44:28,630 churn_library INFO - Saved figure ./images/eda/customer_age_distribution.png
+2026-11-30 08:44:28,672 churn_library INFO - Saved figure ./images/eda/marital_status_distribution.png
+2026-11-30 08:44:28,737 churn_library INFO - Saved figure ./images/eda/total_trans_ct_distribution.png
+2026-11-30 08:44:28,897 churn_library INFO - Saved figure ./images/eda/correlation_heatmap.png
+2026-11-30 08:44:28,897 churn_tests INFO - SUCCESS: perform_eda saved 5 figures
+2026-11-30 08:44:28,897 churn_tests INFO - Running test_encoder_helper
+2026-11-30 08:44:28,901 churn_library INFO - Loaded 10127 rows and 22 columns from ./data/bank_data.csv
+2026-11-30 08:44:28,908 churn_tests INFO - SUCCESS: encoder_helper encoded 5 columns
+2026-11-30 08:44:28,908 churn_tests INFO - Running test_perform_feature_engineering
+2026-11-30 08:44:28,912 churn_library INFO - Loaded 10127 rows and 22 columns from ./data/bank_data.csv
+2026-11-30 08:44:28,918 churn_tests INFO - SUCCESS: feature engineering gave train (7088, 19), test (3039, 19)
+2026-11-30 08:44:28,918 churn_tests INFO - Running test_train_models
+2026-11-30 08:44:28,922 churn_library INFO - Loaded 10127 rows and 22 columns from ./data/bank_data.csv
+2026-11-30 08:44:28,928 churn_library INFO - Running random forest hyperparameter search
+2026-11-30 08:44:34,156 churn_library INFO - Best random forest parameters: {'n_estimators': 200, 'min_samples_split': 5, 'min_samples_leaf': 2, 'max_features': 'sqrt', 'max_depth': 10, 'criterion': 'gini'}
+2026-11-30 08:44:34,156 churn_library INFO - Training logistic regression
+2026-11-30 08:44:34,318 churn_library INFO - Saved figure ./images/results/rf_classification_report.png
+2026-11-30 08:44:34,376 churn_library INFO - Saved figure ./images/results/logistic_classification_report.png
+2026-11-30 08:44:34,450 churn_library INFO - Saved figure ./images/results/roc_curves.png
+2026-11-30 08:44:34,548 churn_library INFO - Saved figure ./images/results/feature_importances.png
+2026-11-30 08:44:42,429 churn_library INFO - Saved figure ./images/results/shap_summary.png
+2026-11-30 08:44:42,429 churn_tests INFO - SUCCESS: train_models saved 2 models and 5 images
+2026-11-30 08:44:42,429 churn_tests INFO - All 6 tests passed
